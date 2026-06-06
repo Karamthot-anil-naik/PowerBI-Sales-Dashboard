@@ -4,13 +4,17 @@
 
 This Power BI dashboard analyzes sales performance using sample business data.
 
+## Dashboard Preview
+
+![Dashboard](screenshots/dashboard.png)
+
 ## Features
 
 - Total Sales KPI
 - Total Profit KPI
 - Sales Trend Analysis
-- Region-wise Sales Analysis
-- Category-wise Sales Analysis
+- Regional Sales Analysis
+- Category Sales Distribution
 - Interactive Region Filter
 
 ## Tools Used
@@ -19,6 +23,8 @@ This Power BI dashboard analyzes sales performance using sample business data.
 - DAX
 - CSV
 
-## Dashboard Preview
+## Files
 
-See dashboard.png inside screenshots folder.
+- dashboard/Sales_Dashboard.pbix
+- data/sales.csv
+- screenshots/dashboard.png
