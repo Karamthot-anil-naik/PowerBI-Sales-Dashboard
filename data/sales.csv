@@ -1,0 +1,11 @@
+OrderID,Date,Region,Product,Category,Quantity,Price
+1001,2025-01-01,South,Laptop,Electronics,2,50000
+1002,2025-01-03,North,Mouse,Accessories,5,500
+1003,2025-01-05,East,Keyboard,Accessories,3,1200
+1004,2025-01-08,West,Laptop,Electronics,1,50000
+1005,2025-02-01,South,Monitor,Electronics,2,12000
+1006,2025-02-10,North,Mouse,Accessories,10,500
+1007,2025-02-15,East,Laptop,Electronics,1,50000
+1008,2025-03-01,West,Keyboard,Accessories,4,1200
+1009,2025-03-10,South,Monitor,Electronics,3,12000
+1010,2025-03-20,North,Laptop,Electronics,2,50000
